@@ -1,0 +1,9 @@
+[project]
+name = "ebcoin"
+description = "Ebcoin fungible token on Stacks"
+authors = ["anthony"]
+telemetry = false
+
+[contracts.ebcoin]
+path = "contracts/ebcoin.clar"
+depends_on = []
